@@ -186,6 +186,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Call of Duty · Updated 2026-12-13 · Shared under the MIT License*
+*Call of Duty · Updated 2026-12-14 · Shared under the MIT License*
 
-<!-- last reviewed 2026-12-13 -->
+<!-- last reviewed 2026-12-14 -->
